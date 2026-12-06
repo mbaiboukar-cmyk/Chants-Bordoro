@@ -1,0 +1,17 @@
+CHANTS BORDORO (CCDAS) - PROJET ANDROID
+
+Ce dossier contient l'application Android complète (WebView hors ligne).
+Les cantiques sont dans app/src/main/assets/index.html.
+
+Obtenir l'APK gratuitement avec GitHub (sans installer de logiciel) :
+1. Créez un compte gratuit sur github.com.
+2. Créez un nouveau dépôt (New repository), par exemple "chants-bordoro".
+3. Cliquez sur "uploading an existing file" et déposez TOUT le contenu de ce dossier
+   (y compris le dossier .github), puis "Commit changes".
+4. Ouvrez l'onglet "Actions" : la construction démarre seule (environ 5 minutes).
+5. Quand le rond devient vert, ouvrez la construction et téléchargez "ChantsBordoro-apk"
+   en bas de la page. Dézippez : vous obtenez app-debug.apk.
+6. Envoyez ce fichier sur le téléphone et installez-le
+   (autoriser l'installation depuis cette source si Android le demande).
+
+Avec Android Studio : File > Open, choisir ce dossier, puis Build > Build APK(s).
